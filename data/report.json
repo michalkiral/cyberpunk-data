@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "stats": {
     "paired": 195,
     "pinned": 4,
@@ -15,7 +15,7 @@
       "theirs": [
         {
           "idProduct": 905085,
-          "trend": 0.04
+          "trend": 0.02
         }
       ]
     },
