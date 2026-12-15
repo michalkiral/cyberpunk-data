@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "stats": {
     "paired": 195,
     "pinned": 4,
     "automatic": 191,
     "flagged": 58,
-    "unmappedExpansion": 364
+    "unmappedExpansion": 367
   },
   "unresolved": [
     {
